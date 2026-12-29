@@ -1,0 +1,6 @@
+{
+  "name": "CAFE Backend Blueprint",
+  "description": "Step 1 FastAPI & SQLite backend blueprint, code explorer, setup guide, and live API sandbox for CAFE: Canteen Automated Food Express.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
